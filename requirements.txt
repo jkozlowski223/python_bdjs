@@ -1,0 +1,6 @@
+pyyaml
+pydantic
+fastapi
+uvicorn
+requests
+fastapi[standard]
