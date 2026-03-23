@@ -1,8 +1,10 @@
 .env/
 __pycache__/
 BDIJS/
+.DS_Store
 
 historia.yaml
 pogoda.json
 quiz.json
 testowy_schemat.py
+
